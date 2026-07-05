@@ -11,8 +11,9 @@ rather than reimplementing chess rules):
 Run this file directly to play a game against the AI from the terminal.
 """
 
-import chess
 import time
+
+import chess
 
 # ---------------------------------------------------------------------------
 # Piece values and piece-square tables (standard, White's perspective).
